@@ -35,7 +35,7 @@ function Hero() {
 
           <Button
             variant="success"
-            href="/Wilson_Resume.pdf"
+            href="/Wilson_Richard_Resume.pdf"
             className="btn"
             download
           >
