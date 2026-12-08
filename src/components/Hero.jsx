@@ -16,6 +16,8 @@ function Hero() {
             <Typewriter
               words={[
                 "Full Stack Developer",
+                "M.Sc. Computer Science Candidate",
+                "AI/ ML Enthusiast",
                 "Programmer"
               ]}
               loop={0}
@@ -29,7 +31,7 @@ function Hero() {
 
           <p>
             <strong>
-              Full Stack Developer with hands-on experience in MERN Stack development and knowledge of Java, PostgreSQL, and modern web technologies. I build responsive and user-friendly web applications with a focus on clean and practical solutions.
+              Full Stack Developer with hands-on experience and knowledge of AI/ML fundamentals. Skilled in React.js, Node.js, Express.js, Java, SQL, MongoDB, and Python data libraries; interested in building practical software applications.
             </strong>
           </p>
 
