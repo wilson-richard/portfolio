@@ -1,3 +1,4 @@
+
 import {
   FaHtml5,
   FaCss3Alt,
@@ -9,6 +10,7 @@ import {
   FaGithub,
   FaCode,
   FaServer,
+  FaDocker,
 } from "react-icons/fa";
 
 import {
@@ -19,6 +21,12 @@ import {
   SiPostgresql,
   SiInsomnia,
   SiVercel,
+  SiNumpy,
+  SiPandas,
+  SiKubernetes,
+  SiGooglecolab,
+  SiJupyter,
+  SiNpm,
 } from "react-icons/si";
 
 function Skills() {
@@ -51,12 +59,20 @@ function Skills() {
     },
 
     {
+      title: "Data Analysis & Visualization",
+      skills: [
+        { name: "NumPy", icon: <SiNumpy color="#4DABCF" /> },
+        { name: "Pandas", icon: <SiPandas color="#E70488" /> },
+        { name: "Matplotlib", icon: <FaCode color="#11557C" /> },
+      ],
+    },
+
+    {
       title: "Database",
       skills: [
+        { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
         { name: "PostgreSQL", icon: <SiPostgresql color="#336791" /> },
         { name: "MySQL", icon: <SiMysql color="#a0cff3" /> },
-        { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
-        
       ],
     },
 
@@ -65,9 +81,16 @@ function Skills() {
       skills: [
         { name: "Git", icon: <FaGitAlt color="#F05032" /> },
         { name: "GitHub", icon: <FaGithub color="#ffffff" /> },
-        { name: "VS Code", icon: <FaCode color="#007ACC" /> },
+        { name: "Docker", icon: <FaDocker color="#2496ED" /> },
+        { name: "Kubernetes", icon: <SiKubernetes color="#326CE5" /> },
+        { name: "Antigravity", icon: <FaCode color="#8B5CF6" /> },
         { name: "Insomnia", icon: <SiInsomnia color="#5849BE" /> },
         { name: "Vercel", icon: <SiVercel color="#ffffff" /> },
+        { name: "VS Code", icon: <FaCode color="#007ACC" /> },
+        { name: "Google Colab", icon: <SiGooglecolab color="#F9AB00" /> },
+        { name: "Jupyter Notebook", icon: <SiJupyter color="#F37626" /> },
+        { name: "pgAdmin 4", icon: <SiPostgresql color="#336791" /> },
+        { name: "npm", icon: <SiNpm color="#CB3837" /> },
       ],
     },
   ];
@@ -78,7 +101,8 @@ function Skills() {
 
       <p className="skills-intro">
         Technologies and tools I use to build modern, responsive,
-        and user-friendly web applications.
+        and user-friendly web applications, along with data analysis
+        and visualization.
       </p>
 
       <div className="skill-categories">
